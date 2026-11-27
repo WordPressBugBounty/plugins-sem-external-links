@@ -2,7 +2,7 @@
 /*
 Plugin Name: External Links
 Description: Marks outbound links as such, with various effects that are configurable under <a href="options-general.php?page=external-links">Settings / External Links</a>.
-Version: 6.8.2
+Version: 6.8.3
 Author: Denis de Bernardy & Mike Koepke
 Text Domain: sem-external-links
 Domain Path: /lang
@@ -22,7 +22,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define('sem_external_links_version', '6.8.2');
+define('sem_external_links_version', '6.8.3');
 
 require_once dirname( __FILE__ ) . '/sem-external-links-html.php';
 
@@ -496,10 +496,6 @@ class sem_external_links {
 	 **/
 
 	function is_external($url) {
-		if ( (substr($url, 0, 2) != '//') && (strpos($url, 'http://') !== false)
-			&& (strpos($url, 'https://') !== false) )
-			return false;
-
 		if ( $url == 'http://' || $url == 'https://' )
 			return false;
 

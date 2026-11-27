@@ -3,7 +3,7 @@ Contributors: Denis-de-Bernardy, Mike_Koepke, aaron13100
 Tags: external-links, nofollow, link-target, link-icon, semiologic
 Requires at least: 2.8
 Tested up to: 7.1
-Stable tag: 6.8.2
+Stable tag: 6.8.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -60,6 +60,10 @@ The plugin supports a non-started rel="follow" attribute on links to override th
 
 
 == Change Log ==
+
+= 6.8.3 =
+
+- Fix: apply external link settings to outbound URLs that contain an embedded URL.
 
 = 6.8.2 =
 
